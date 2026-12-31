@@ -19,6 +19,10 @@ Or run the downloadable archive with `python nbs-screenshot.pyz`. You can inspec
 
 ## One long PNG
 
+**[See a full-size scrolling capture](scrolling.png)** · [Try the offline test page](tools/scroll-demo.html)
+
+Open `tools/scroll-demo.html` in a browser and start halfway down. The example PNG came from eight views in Edge. The fourteen entries appear in order with one fixed header and one footer. Windows can round off the outer corners.
+
 1. Make the document fully visible. Choose **Scrolling window** and click inside the content. Drag a rectangle instead to isolate a nested scroll pane. Keep its center over the part that scrolls.
 2. Leave the window still. By default the app scrolls up to the beginning, then sends wheel messages down until the view stops changing. Clear **From top** to start where you are. **Slow page** allows more paint time. Esc stops the run.
 3. Scroll through the preview to check the joins. Drag boxes, arrows or blur, undo the last 12 edits, then use Ctrl+S or Ctrl+C at original resolution. Blur is cosmetic, unsuitable for secrets. **Region** takes a single still.
